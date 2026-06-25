@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: #fbf9f4;
+  color: #22302e;
+  font-family: var(--font-source), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+::selection {
+  background: #c9962e;
+  color: #ffffff;
+}
+
+/* Focus ring in brass */
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid #c9962e;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Devanagari numerals and labels keep latin numerals readable */
+.font-deva {
+  font-feature-settings: "kern" 1;
+}
